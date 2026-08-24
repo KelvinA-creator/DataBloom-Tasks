@@ -1,4 +1,3 @@
-# DataBloom-Tasks
 # Assignment API
 
 This project is a simple Assignment API built using FastAPI.
